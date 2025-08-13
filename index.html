@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Carla Guimarães</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header class="header">
+    <div class="logo">
+        <img src="img/Capturar.PNG" alt="Logo do Studio Carla Guimarães"> <!-- Coloque o caminho correto da sua logo -->
+    </div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="header-text">
+        <h1 class="titulo">Studio Carla Guimarães</h1>
+        <p class="subtitulo">Transformando Beleza em Arte</p>
+    </div>
+</header>
+
+    <section class="container">
+        <h2>Descubra os melhores produtos O Boticário</h2>
+        <p>Perfumes, cuidados com a pele e muito mais.</p>
+        <img src="img/ChatGPT Image Aug 5, 2025, 09_25_20 PM.png" alt="">
+    </section>
+
+    <section class="menu">
+        <button onclick="filtrar('perfume')">Perfumes</button>
+        <button onclick="filtrar('creme')">Cremes</button>
+        <button onclick="filtrar('sabonete')">Sabonetes</button>
+        <button onclick="filtrar('kit')">Kits</button>
+    </section>
+
+    <section class="produtos">
+        <h2>Catálogo</h2>
+        <div class="produtos-grid">
+            <div class="produto" data-category="perfume">
+                <img src="img/antitranspirante-desodorante.jpg" alt="">
+                <h3>Antitranspirante Desodorante Aerosol 48hrs</h3>
+                <p class="preco">R$ 37,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/dedodorante-zaad.jpg" alt="">
+                <h3>Antitranspirante Zaad Desodorante Aerosol</h3>
+                <p class="preco">R$ 37,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/body-spray-desodorante-quasar.jpg" alt="">
+                <h3>Body Spray Desodorante Quasar Blue</h3>
+                <p class="preco">R$ 47,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/body-spray-magnific.jpg" alt="">
+                <h3>Body Spray Magnific Eudora</h3>
+                <p class="preco">R$ 41,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="creme">
+                <img src="img/creme-acetinado-hidratante.jpg" alt="">
+                <h3>Creme Acetinado Hidratante Corporal</h3>
+                <p class="preco">R$ 99,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="creme">
+                <img src="img/creme-de-maos.jpg" alt="">
+                <h3>Creme de Mãos 30g</h3>
+                <p class="preco">R$ 19,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/desodorante-hidratante-imensi.jpg" alt="">
+                <h3>Desodorante Hidratante Corporal Imensi</h3>
+                <p class="preco">R$ 52,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/desodorante-the-blend-aerosol.jpg" alt="">
+                <h3>Desodorante The Bland Aerosol</h3>
+                <p class="preco">R$ 37,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/her-code-touch-parfum.jpg" alt="">
+                <h3>Her Code Touch Perfume</h3>
+                <p class="preco">R$ 239,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="kit">
+                <img src="img/kit-presente-baby-ninho.jpg" alt="">
+                <h3>Kit Presente Baby Ninho</h3>
+                <p class="preco">R$ 51,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/locao-perfumada-corporal-rosa-marcante.jpg" alt="">
+                <h3>Loção Perfumada Desodorante Corporal</h3>
+                <p class="preco">R$ 32,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/quasar-deep-colonia.jpg" alt="">
+                <h3>Quasar Deep Blue Colônia</h3>
+                <p class="preco">R$ 164,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="perfume">
+                <img src="img/refil-locao-desodorante-hidratante-corporal.jpg" alt="">
+                <h3>Refil Loção Desodorante Hidratante Quinoa</h3>
+                <p class="preco">R$ 67,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="sabonete">
+                <img src="img/sabontes-perfumados-2-unidades.jpg" alt="">
+                <h3>Sabonetes Perfumados 2 Unidades de 90g Cada</h3>
+                <p class="preco">R$ 25,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="sabonete">
+                <img src="img/sabontes-perfumados-5-unidades.jpg" alt="">
+                <h3>Sabonetes Perfumados 5 Unidades de 80g Cada</h3>
+                <p class="preco">R$ 49,90</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="creme">
+                <img src="img/shampo-condicionador-eudora-siage-resgate.jpg" alt="">
+                <h3>Shampoo + Codicionador Resgate Imediato Eudora</h3>
+                <p class="preco-produto1">R$ 47,99</p>
+                <p class="preco-produto2">R$ 49,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+            <div class="produto" data-category="creme">
+                <img src="img/shampo-condicionador-eudora-siage.jpg" alt="">
+                <h3>Shampoo + Codicionador Pro Cronology Eudora</h3>
+                <p class="preco-produto1">R$ 47,99</p>
+                <p class="preco-produto2">R$ 49,99</p>
+                <a href="https://wa.link/0jxkwq" class="btn-pedir" target="_blank">Pedir</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="popup" class="popup">
+        <p>Quer receber promoções no WhatsApp?</p>
+        <a href="https://wa.link/0jxkwq?text=Quero%20receber%20promoções!" class="btn">Sim!</a>
+        <span onclick="fecharPopup()">Fechar</span>
+    </div>
+
+    <section class="sobre">
+        <h2>Sobre Mim</h2>
+        <img src="img/Capturar.PNG" alt="">
+        <p>Olá! Me chamo Carla Guimarães e sou revendedora de produtos O Boticário a mais de 2 anos. Atendo com muito
+            carinho e compromisso. Faça seu pedido e receba em casa!</p>
+        </p>
+    </section>
+
+    <footer>
+        <p class="foot">© 2025 - Studio Carla Guimarães | <a href="https://www.instagram.com/studiocarlaguimaraes"
+                target="_blank" class="insta">Instagram</a></p>
+    </footer>
+
+</body>
+<script src="scripts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+</html>

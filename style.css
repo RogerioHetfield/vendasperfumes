@@ -1,0 +1,545 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #fef8f5;
+    color: #333;
+}
+
+header {
+    background: #f5d0d0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #a30058;
+}
+
+.btn-whatsapp{
+    background: #25d366;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container h2 {
+    font-size: 28px;
+    color: #a30058;
+}
+
+.container img {
+    max-width: 900px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.produtos {
+    padding: 40px 20px;
+    background: #fff;
+}
+
+.produtos h2 {
+    background: #f5d0d0;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #a30058;
+    font-size: 40px;
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.produto {
+    background: #fbe3e3;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.btn-pedir {
+    display: inline-block;
+    margin-top: 10px;
+    background: #a30058;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #d81b60;
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+
+
+.sobre {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer {
+    background: #f5d0d0;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.popup {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #fff0f5;
+  padding: 15px;
+  border-radius: 10px;
+  display: none;
+}
+
+.produto p {
+    font-weight: bolder;
+    color: red;
+    font-size: 25px;
+} */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* Fonte bonita */
+    margin: 0;
+    /* Remove margens padrão */
+    padding: 0;
+    /* Remove preenchimento padrão */
+    background-color: #f5f5f5;
+    /* Fundo claro */
+}
+
+header.header {
+    background-color: #da75eb; /* Fundo escuro */
+    color: white; /* Cor do texto */
+    padding: 15px 5px; /* Espaçamento interno */
+    display: flex; /* Exibe elementos em linha */
+    justify-content: space-between; /* Espaçamento entre elementos */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.logo img {
+    height: 60px; /* Altura da logo */
+}
+
+.navbar ul {
+    list-style: none; /* Remove marcadores da lista */
+    padding: 0; /* Remove o preenchimento */
+    margin: 0; /* Remove margens */
+    display: flex; /* Exibe itens do menu em linha */
+    font-size: 1.3em;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar li {
+    margin: 0 15px; /* Espaçamento entre itens do menu */
+}
+
+.navbar a {
+    color: white; /* Cor dos links */
+    text-decoration: none; /* Remove sublinhado */
+    font-size: 1.1em; /* Tamanho da fonte dos links */
+    transition: color 0.3s; /* Transição suave para a cor */
+}
+
+.navbar a:hover {
+    color: #dc13dc; /* Cor ao passar o mouse */
+}
+
+.header-text {
+    text-align: right; /* Alinha o texto à direita */
+}
+
+.titulo {
+    font-family: 'Arial', sans-serif; /* Fonte do título */
+    font-size: 2.5em; /* Tamanho da fonte do título */
+    margin: 0; /* Remove margens */
+}
+
+.subtitulo {
+    font-size: 1.2em; /* Tamanho da fonte do subtítulo */
+    margin-top: 5px; /* Margem em cima do subtítulo */
+}
+
+.container {
+    text-align: center;
+    /* Centraliza o texto na seção */
+    padding: 20px;
+    /* Espaçamento ao redor da seção */
+}
+
+.container img {
+    width: 50%;
+}
+
+.container h2 {
+    color: #da75eb;
+}
+
+.container p {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.menu {
+    background-color: #f8f9fa; /* Cor de fundo clara */
+    padding: 20px; /* Espaçamento interno */
+    display: flex; /* Exibe os botões em linha */
+    justify-content: center; /* Centraliza os botões horizontalmente */
+    gap: 15px; /* Espaçamento entre os botões */
+    border-radius: 8px; /* Bordas arredondadas */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.menu button {
+    background-color: #d81b60; /* Cor de fundo do botão */
+    color: white; /* Cor do texto */
+    border: none; /* Remove bordas padrão */
+    border-radius: 5px; /* Bordas arredondadas nos botões */
+    padding: 10px 20px; /* Espaco interno nos botões */
+    font-size: 1em; /* Tamanho da fonte */
+    cursor: pointer; /* Cursor como mão ao passar sobre o botão */
+    transition: background-color 0.3s, transform 0.2s; /* Transição suave para cor e transformação */
+}
+
+.produtos h2 {
+   color: #d81b60;
+   display: flex;
+   text-align: center;
+   align-items: center;
+   text-align: center;
+   justify-content: center;
+}
+
+.menu button:hover {
+    background-color: #79002c; /* Cor ao passar o mouse */
+    transform: translateY(-2px); /* Leve elevação ao passar o mouse */
+}
+
+.menu button:active {
+    transform: translateY(1px); /* Efeito de pressionar ao clicar */
+}
+
+.produtos {
+    padding: 20px;
+    /* Espaçamento ao redor da seção de produtos */
+}
+
+.btn-whatsapp,
+.btn-pedir {
+    background-color: #a30058;
+    /* Cor do botão */
+    color: white;
+    /* Cor do texto do botão */
+    padding: 10px 20px;
+    /* Espaçamento interno do botão */
+    text-decoration: none;
+    /* Remove o sublinhado do link */
+    border-radius: 5px;
+    /* Bordas arredondadas */
+    transition: background-color 0.3s;
+    /* Efeito ao passar o mouse */
+}
+
+.btn-whatsapp:hover,
+.btn-pedir:hover {
+    background-color: #018786;
+    /* Cor do botão ao passar o mouse */
+}
+
+.produtos-grid {
+    display: grid;
+    /* Usamos grid para organizar os produtos */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    /* Cria colunas responsivas */
+    gap: 20px;
+    /* Espaçamento entre os produtos */
+}
+
+.produto {
+    background-color: white;
+    /* Fundo branco para os produtos */
+    border: 1px solid #e0e0e0;
+    /* Borda suave */
+    border-radius: 5px;
+    /* Bordas arredondadas */
+    padding: 15px;
+    /* Espaçamento interno */
+    text-align: center;
+    /* Centraliza o texto dentro do produto */
+}
+
+.produto img {
+    max-width: 100%;
+    /* Imagem responsiva */
+    height: auto;
+    /* Mantém a proporção da imagem */
+}
+
+footer {
+    text-align: center;
+    /* Centraliza o texto no rodapé */
+    padding: 20px;
+    /* Espaçamento ao redor do rodapé */
+    background-color: #6200ea;
+    /* Mesma cor do cabeçalho */
+    color: white;
+    /* Cor do texto */
+}
+
+.foot {
+    color: white;
+}
+
+.insta {
+    color: #03dac6;
+}
+
+.sobre {
+    text-align: center;
+    /* Centraliza o texto na seção sobre mim */
+    padding: 20px;
+    /* Espaçamento ao redor da seção */
+    background-color: #e1bee7;
+    /* Fundo suave para a seção sobre mim */
+}
+
+.titulo {
+    font-size: 2.5em;
+    /* Tamanho maior para o título */
+    margin: 0.5em 0;
+    /* Margem acima e abaixo do título */
+}
+
+h2 {
+    color: #6200ea;
+    /* Cor para os sub-títulos */
+    margin-bottom: 10px;
+    /* Margem abaixo do h2 */
+}
+
+p {
+    line-height: 1.6;
+    /* Aumenta o espaçamento entre linhas para melhor leitura */
+    color: #333;
+    /* Cor do texto */
+}
+
+.produto {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Sombra suave */
+    transition: transform 0.3s;
+    /* Efeito ao passar o mouse */
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    /* Levanta o produto ao passar o mouse */
+}
+
+header {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    /* Sombra suave no cabeçalho */
+}
+
+.sobre img {
+    border-radius: 50%;
+    /* Faz a imagem ficar redonda */
+    width: 100px;
+    /* Largura da imagem */
+    height: 100px;
+    /* Altura da imagem */
+}
+
+.sobre p {
+    max-width: 600px;
+    /* Limita a largura do texto */
+    margin: 0 auto;
+    /* Centraliza o texto */
+    padding: 10px;
+    /* Espaçamento interno */
+}
+
+.popup {
+    display: none;
+    /* Começa invisível */
+    position: fixed;
+    /* Fica fixo na tela */
+    top: 50%;
+    /* Centraliza verticalmente */
+    left: 50%;
+    /* Centraliza horizontalmente */
+    transform: translate(-50%, -50%);
+    /* Ajusta a posição */
+    background-color: white;
+    /* Fundo branco */
+    padding: 20px;
+    /* Espaçamento interno */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    /* Sombra */
+    z-index: 1000;
+    /* Fica acima de outros elementos */
+}
+
+.popup p {
+    margin: 10px 0;
+    /* Margem para o texto */
+}
+
+.preco {
+    font-size: 1.5em;
+    /* Aumenta o tamanho da fonte */
+    color: #ff5722;
+    /* Uma cor vibrante para destacar o preço */
+    font-weight: bold;
+    /* Deixa o texto mais grosso */
+    margin: 10px 0;
+    /* Espaçamento em cima e embaixo */
+    text-align: center;
+    /* Centraliza o texto */
+    background-color: #fff3e0;
+    /* Fundo suave para destacar os preços */
+    border-radius: 5px;
+    /* Bordas arredondadas */
+    padding: 10px;
+    /* Espaçamento interno */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* Sombra suave para dar profundidade */
+    transition: transform 0.3s;
+    /* Efeito de transição ao passar o mouse */
+}
+
+.preco:hover {
+    transform: scale(1.05);
+    /* Aumenta ligeiramente o preço ao passar o mouse */
+}
+
+.preco-produto1 {
+    color: #ff5722; /* Cor para o primeiro preço */
+    font-weight: bold; /* Negrito */
+    background-color: #ffe0b2; /* Fundo leve */
+    border-radius: 5px; /* Bordas arredondadas */
+    padding: 5px; /* Espaçamento interno */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    font-size: 1.2em; /* Tamanho padrão dos preços */
+    margin: 10px 0; /* Espaçamento em cima e embaixo */
+    text-align: center; /* Centraliza o texto */
+}
+
+.preco-produto2 {
+    color: #4caf50; /* Cor diferente para o segundo preço */
+    font-weight: normal; /* Peso normal */
+    background-color: #c8e6c9; /* Fundo suave diferente */
+    border-radius: 5px; /* Bordas arredondadas */
+    padding: 5px; /* Espaçamento interno */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    font-size: 1.2em; /* Tamanho padrão dos preços */
+    margin: 10px 0; /* Espaçamento em cima e embaixo */
+    text-align: center; /* Centraliza o texto */
+}
+
+/* Estilos para tablets (até 991px) */
+@media screen and (max-width: 991px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .header-text {
+    margin-top: 10px;
+  }
+
+  .container img {
+    width: 100%;
+    height: auto;
+  }
+
+  .produtos-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Estilos para celulares (até 600px) */
+@media screen and (max-width: 1600px) {
+  .logo img {
+    width: 100px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .titulo {
+    font-size: 24px;
+  }
+
+  .subtitulo {
+    font-size: 16px;
+  }
+
+  .container h2, .menu button, .produtos h2 {
+    font-size: 18px;
+  }
+
+  .produtos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .produto img {
+    width: 100%;
+  }
+
+  .popup {
+    width: 90%;
+  }
+}
